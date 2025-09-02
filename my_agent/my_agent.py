@@ -37,7 +37,6 @@ tasks = [
 model = ChatOllama(model="llama3.2")
 
 # assign model and tools to the agent
-# os.environ["GOOGLE_API_KEY"] = "AIzaSyBaRw3LMUUZrMUvuEVZswaxcwoQRMgl8tE"
 
 #tool definition
 def get_all_tasks():
